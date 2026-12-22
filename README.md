@@ -299,4 +299,4 @@ scripts/
 
 ## License
 
-MIT © Johan. The license is declared in [`package.json`](package.json).
+MIT © 2026 Johan Bhalsod. See [`LICENSE`](LICENSE).
